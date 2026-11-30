@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WeatherWise</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+        <header>
+        <h1>WeatherWise</h1>
+        <p>Know your weather, plan your day!</p>
+        </header>   
+
+        <main class="layout">
+            
+<aside class="sidebar">
+    <h3>WeatherWise</h3>
+
+    <nav>
+        <a href="#" class="active">⌂ Home</a>
+        <a href="#weather">☀ Current Weather</a>
+        <a href="#forecast-section">▦ 7-Day Forecast</a>
+        <a href="#about">ⓘ About</a>
+    </nav>
+    </aside>
+
+        <div class="content">
+        <section class="search">
+            <input type="text" id="city" placeholder="enter the city name">
+            <button id="searchBtn">Search</button>
+        </section>
+
+        <p id="message"></p>
+
+        <section id="weather">
+            <h2 id="location">Search for city</h2>
+            <h1 id="temperature">--°C</h1>
+            <p id="description">Weather information will appear here.</p>
+        </section>
+
+        <section id="forecast-section">
+            <h2>7-day forecast</h2>
+
+            <label for="sort">Sort by temperature</label>
+            <select id="sort"> 
+                <option value="none">Default</option>
+                <option value="asc">lowest first</option>
+                <option value="desc">higher first</option>
+            </select>
+
+            <div id="forecast"></div>
+        </section>
+        </div>
+        </main>
+        <footer id="about">
+            <p>Weather data provided by Open-Meteo</p>
+        </footer>
+    </body>
+</html>

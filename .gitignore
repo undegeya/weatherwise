@@ -1,0 +1,5 @@
+#ignore environment files
+.env*
+
+#ignore log files
+.log
