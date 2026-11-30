@@ -29,11 +29,12 @@ Two APIs used are:
 
 Project Structure
 
-|-index.html
-|-style.css
-|-script.js
-|-.gitignore
-|-README.md
+weatherwise/
+├── index.html
+├── style.css
+├── script.js
+├── .gitignore
+└── README.md
 
 How to Run Locally
 
@@ -57,9 +58,9 @@ How To Use
 
 Deployment
 
-The application will be deployed on two web servers(Web01 and Web02).
-HAProxy will be configured on LB01 to distribute incoming requests between both servers.
-Detailed deployment instructions and server configurations will be documented here.
+The application has been deployed on two web servers(Web01 and Web02).
+HAProxy has been configured on LB01 to distribute incoming requests between both servers.
+Detailed deployment instructions and server configurations documented here.
 
 Testing
 
@@ -73,11 +74,11 @@ The application has been tested for:
 
 Demo Video
 
-watch full video here:
+watch full video here: 
 
 Live Application
 
-Coming soon
+Link: http://3.9.14.74
 
 Credits
 
